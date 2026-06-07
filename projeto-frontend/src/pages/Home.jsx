@@ -1,7 +1,7 @@
 function Home(){
     return( 
         <>
-            <h1>Bem vindo ao sistema de gerenciamento de tarefas</h1>
+            <h1>Bem vindo ao Sistema de Gerenciamento de Tarefas</h1>
         </>
     );
 };
