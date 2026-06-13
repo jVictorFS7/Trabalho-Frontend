@@ -11,6 +11,7 @@ function App(){
         <Routes>
             <Route path="/" element={<Home />} />
             <Route path="cadastro" element={<Cadastro />} />
+            <Route path="tarefa/editar/:id" element={<Cadastro />} />
             <Route path="listagem" element={<Listagem />} />
         </Routes>
         </>

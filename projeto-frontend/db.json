@@ -1,12 +1,4 @@
 {
-  "tarefas": [
-    {
-      "nome": "teste",
-      "descricao": "tes",
-      "data": "2026-06-07",
-      "estado": "Aberto",
-      "id": "mJ04sso4lcs"
-    }
-  ],
+  "tarefas": [],
   "$schema": "./node_modules/json-server/schema.json"
 }

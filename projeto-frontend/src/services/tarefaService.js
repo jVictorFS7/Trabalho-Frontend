@@ -56,7 +56,7 @@ async function modificar(tarefa){
 async function remover(tarefa){
     try{
     const resposta = await fetch(`${url}/${tarefa.id}`,{
-        mehotd: "DELETE"
+        method: "DELETE"
     });
     const dados = await resposta.json();
     return dados;
