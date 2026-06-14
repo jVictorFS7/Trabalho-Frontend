@@ -2,6 +2,7 @@ import {Link, useNavigate, useParams} from "react-router";
 import {useForm} from "react-hook-form";
 import {criar, modificar, obter} from "../services/tarefaService";
 import { useEffect, useState } from "react";
+import "./Cadastro.css";
 
 function Cadastro(){
     const {register, handleSubmit, reset,  formState: { errors }} = useForm();
@@ -85,32 +86,34 @@ function Cadastro(){
     
     
     return (
-        <>
-            <h1>Adicionar Tarefas</h1>
+        <main class="main_paginas">
+            <header>
+                <h1>Adicionar Tarefas</h1>
+            </header>
             <p>{erro}</p>
             <form onSubmit={handleSubmit(salvar)}>
-                <div>
+                <div class="campos">
                     <label htmlFor="tarefa">Tarefa</label>
-                    <input type="text" id="tarefa" {...register("nome", regras.nome_tarefa)} />
-                    {errors?.nome && <p>{errors.nome.message}</p>}
+                    <input type="text" placeholder="Qual será a tarefa?" id="tarefa" {...register("nome", regras.nome_tarefa)} />
+                    {errors?.nome && <p class="msg_erro">{errors.nome.message}</p>}
                 </div>
-                <div>
+                <div class="campos">
                     <label htmlFor="descricao">Descrição</label>
-                    <input type="text" placeholder="Descrição" id="descricao" {...register("descricao")}/>
+                    <input type="text" placeholder="Escreva uma breve descrição" id="descricao" {...register("descricao")}/>
                 </div>
-                <div>
+                <div class="campos">
                     <label htmlFor="data">Data</label>
                     <input
                         type="date"
                         id="data"
                         {...register("data", regras.data_tarefa)}
                     />
-                    {errors?.data && <p>{errors.data.message}</p>}
+                    {errors?.data && <p class="msg_erro">{errors.data.message}</p>}
                 </div>
-                <Link to="/">Desistir</Link>
                 <button type="submit">Salvar</button>
             </form>            
-        </>
+            <Link to="/" id="botao_voltar">Voltar</Link>
+        </main>
     );
 
 }

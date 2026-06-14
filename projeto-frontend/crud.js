@@ -13,7 +13,7 @@ async function main(){
     resposta = await obter(resposta[0]);
     console.log("Tarefa consultada...", resposta);
 
-    resposta = await modificar({id:resposta.id, nome:resposta.nome, descricao: resposta.descricao, data: resposta.data});
+    resposta = await modificar({});
     console.log("Tarefa atualizada...", resposta);
 
     resposta = await remover(resposta);

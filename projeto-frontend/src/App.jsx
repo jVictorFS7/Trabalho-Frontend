@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import Cadastro from "./pages/Cadastro";
 import Listagem from "./pages/Listagem";
 import Menu from "./components/Menu";
+import "./App.css";
 
 function App(){
     return(

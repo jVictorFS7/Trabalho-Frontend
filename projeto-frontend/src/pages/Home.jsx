@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { listar } from "../services/tarefaService";
+import "./Home.css";
 
 function Home(){
     const [tarefasHoje, setTarefasHoje] = useState([]);
@@ -28,10 +29,12 @@ function Home(){
     }, []);
 
     return( 
-        <>
-            <h1>Bem vindo ao Sistema de Gerenciamento de Tarefas</h1>
-            <h2>Tarefas de Hoje</h2>
-            {tarefasHoje.length === 0 ? (
+        <main class="main_paginas">
+            <header>
+                <h1>Tarefas de Hoje</h1>
+            </header>
+            <section>
+                {tarefasHoje.length === 0 ? (
                 <p>Nenhuma tarefa para hoje 🎉</p>
             ) : (
                 <ul>
@@ -42,7 +45,8 @@ function Home(){
                     ))}
                 </ul>
             )}
-        </>
+            </section>
+        </main>
     );
 };
 
